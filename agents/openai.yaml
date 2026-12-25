@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求优化与自动执行"
+  short_description: "根据任务和偏好优化提示词，支持自动执行、展示并执行或仅生成提示词"
+  default_prompt: "使用 $prompt-runner 处理我的需求，若尚未指定模式，请先让我选择。"
